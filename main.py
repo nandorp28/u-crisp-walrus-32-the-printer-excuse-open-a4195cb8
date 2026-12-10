@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "It printed 200 pages of Dave's fantasy draft at 9:58, then saw my "
-    "one-page resignation and suddenly remembered whose side it's on."
+    "At 9:58 it printed 120 karaoke pages for my wife, then read my "
+    "paternity results and refused to break the news to either of us."
 )
 
 
